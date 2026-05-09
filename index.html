@@ -21,7 +21,7 @@
 </head>
 <body>
     <h1>Privacy Policy for XSnap</h1>
-    <p class="date">Last updated: April 27, 2026</p>
+    <p class="date">Last updated: May 9, 2026</p>
 
     <h2>Overview</h2>
     <p>XSnap is a screenshot and productivity tool for macOS. Your privacy is important to us. This policy explains what data XSnap accesses and how it is handled.</p>
@@ -30,15 +30,20 @@
     <p><strong>XSnap does not collect, store, or transmit any personal data.</strong> The app operates entirely offline. No analytics, telemetry, or tracking of any kind is included.</p>
 
     <h2>Local Data</h2>
-    <p>All screenshots, annotations, and captured images are stored locally on your Mac in locations you choose (e.g., Pictures folder). Temporary captures are stored in the app's sandboxed container and are not shared with any third party.</p>
+    <p>All screenshots, annotations, and captured images are stored locally on your Mac in locations you choose (e.g., ~/Pictures/XSnap or a custom folder you select via the standard macOS folder picker). Temporary captures and pinned images are held in memory only during the current app session and are discarded when the app quits. XSnap does not save user screenshots into the app container or any hidden location.</p>
 
     <h2>Permissions</h2>
-    <p>XSnap requests the following macOS permissions to function:</p>
+    <p>XSnap requests the following macOS permission to function:</p>
     <ul>
         <li><strong>Screen Recording</strong> — Required to capture screenshots of your screen, windows, and selected regions.</li>
-        <li><strong>Accessibility</strong> — Required for global keyboard shortcuts and window detection.</li>
     </ul>
-    <p>These permissions are used solely for the app's core functionality. No data from these permissions is transmitted anywhere.</p>
+    <p>This permission is used solely for the app's core functionality. No data from this permission is transmitted anywhere.</p>
+
+    <h2>Information Captured by XSnap</h2>
+    <p>XSnap captures images of your screen only when you explicitly invoke a capture command (for example, region capture, window capture, OCR capture, or color picker). XSnap does not record video, does not record audio, and does not capture keystrokes. Captured images are processed entirely on your device. They are never uploaded, never transmitted to any server, and never shared with any third party. Captured images are saved to disk only when you choose to save them, and only to the location you select.</p>
+
+    <h2>How XSnap Handles Your Captures</h2>
+    <p>When you take a screenshot, the captured image is held in memory so you can annotate, copy, pin, or save it. The image is written to disk only when you explicitly choose to save — either via the Save dialog or to your configured save folder. XSnap does not automatically upload, sync, or transmit captured images. There are no third-party SDKs, analytics frameworks, or remote endpoints in the app.</p>
 
     <h2>Third-Party Services</h2>
     <p>XSnap does not integrate with any third-party services, SDKs, or APIs. All processing (including OCR text recognition) is performed locally on your device using Apple's built-in frameworks.</p>
